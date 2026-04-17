@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art in Frame - ศิลปะในกรอบ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Art in Frame</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+                    <li><a href="#about" class="nav-link">เกี่ยวกับเรา</a></li>
+                    <li><a href="#gallery" class="nav-link">แกลเลอรี่</a></li>
+                    <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="section">
+            <div class="container">
+                <h2>ยินดีต้อนรับสู่ <span class="rainbow-3d">Art in Frame</span></h2>
+                <p>กรอบรูปสั่งทำสำหรับงานศิลป์และความทรงจำอันล้ำค่าของคุณ เราเปลี่ยนทุกชิ้นงานให้กลายเป็นผลงานชั้นเลิศด้วยฝีมือที่พิถีพิถัน</p>
+                <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">เริ่มต้นการใช้งาน</button>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>เกี่ยวกับเรา</h2>
+                <p>Art in Frame เป็นร้านกรอบรูปชั้นนำที่มุ่งเน้นการสร้างกรอบรูปที่ไม่เพียงแต่ปกป้องงานศิลปะของคุณ แต่ยังเพิ่มความงามและคุณค่าให้กับมันอีกด้วย เราใช้วัสดุคุณภาพสูงและเทคนิคการผลิตที่ทันสมัย เพื่อให้มั่นใจว่าทุกชิ้นงานจะออกมาสมบูรณ์แบบ</p>
+                <p>บริการของเรา:</p>
+                <ul>
+                    <li>กรอบรูปสั่งทำพิเศษ</li>
+                    <li>ปรึกษาการออกแบบกรอบรูป</li>
+                    <li>ซ่อมแซมและบูรณะกรอบรูปเก่า</li>
+                    <li>จัดส่งและติดตั้งที่บ้าน</li>
+                </ul>
+                <p>เรามีประสบการณ์กว่า 15 ปีในการให้บริการกรอบรูป และได้ทำงานกับลูกค้าจากหลากหลายวงการ รวมถึงศิลปิน นักสะสม และธุรกิจต่างๆ</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <h2>แกลเลอรี่</h2>
+                <p>ชมผลงานศิลปะในกรอบของเรา</p>
+                <div class="slideshow-container">
+                    <div class="slideshow">
+                        <div class="slide active">รูปที่ 1</div>
+                        <div class="slide">รูปที่ 2</div>
+                        <div class="slide">รูปที่ 3</div>
+                        <div class="slide">รูปที่ 4</div>
+                        <div class="slide">รูปที่ 5</div>
+                    </div>
+                    <button class="prev">&lt;</button>
+                    <button class="next">&gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>ติดต่อเรา</h2>
+                <p>ติดต่อเราเพื่อสั่งทำกรอบรูปศิลปะ</p>
+                <div class="contact-info">
+                    <p><strong>อีเมล:</strong> info@artinframe.com</p>
+                    <p><strong>โทรศัพท์:</strong> 02-123-4567</p>
+                    <p><strong>ที่อยู่:</strong> 123 ถนนศิลปะ เขตบางรัก กรุงเทพฯ 10500</p>
+                    <p><strong>เวลาทำการ:</strong> จันทร์-ศุกร์ 9:00-18:00 น.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
